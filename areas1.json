@@ -1,0 +1,50 @@
+{
+  "16-4": {
+    "name": "坂本 16-4（破木・鶴喰・田上・百済来下・百済来上）",
+    "rules": {
+      "burnable": {
+        "byweekday": [
+          "Tue",
+          "Fri"
+        ]
+      },
+      "recycle": {
+        "weekday": "Wed",
+        "weeks": [
+          5
+        ],
+        "advance_one_week_in_months": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12
+        ],
+        "substitute_dates": [
+          "2026-03-04"
+        ]
+      }
+    },
+    "notes": "資源は原則第5水曜／該当月は一週間繰上げ。最新は公式PDFを必ず確認してください。"
+  },
+  "5": {
+    "name": "例：旧八代市・◯◯地区（カレンダー番号 5）",
+    "rules": {
+      "burnable": {
+        "byweekday": [
+          "Tue",
+          "Fri"
+        ]
+      },
+      "recycle": {
+        "weekday": "Thu",
+        "weeks": [
+          1,
+          3
+        ]
+      }
+    }
+  }
+}
